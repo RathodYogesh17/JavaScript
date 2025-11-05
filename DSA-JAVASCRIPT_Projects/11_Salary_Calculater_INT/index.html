@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Salary Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Salary Calculator</h1>
+    <form id="salary-form" autocomplete="off">
+      <fieldset>
+        <legend>Salary Inputs</legend>
+        <label for="basic-salary">Basic Salary (Monthly or Hourly):</label>
+        <input type="number" id="basic-salary" min="0" step="0.01" required />
+
+        <label for="salary-mode">Salary Mode:</label>
+        <select id="salary-mode" required>
+          <option value="monthly">Monthly</option>
+          <option value="hourly">Hourly</option>
+        </select>
+
+        <label for="allowances">Allowances (Optional):</label>
+        <input type="number" id="allowances" min="0" step="0.01" value="0" />
+
+        <label for="deductions">Other Deductions (Optional):</label>
+        <input type="number" id="deductions" min="0" step="0.01" value="0" />
+      </fieldset>
+
+      <fieldset>
+        <legend>Tax and Overtime</legend>
+        <label for="tax-rate">Tax Rate %:</label>
+        <input type="number" id="tax-rate" min="0" max="100" step="0.01" required />
+
+        <label for="overtime-hours">Overtime Hours (Optional):</label>
+        <input type="number" id="overtime-hours" min="0" step="0.1" value="0" />
+
+        <label for="overtime-rate">Overtime Rate (per hour, Optional):</label>
+        <input type="number" id="overtime-rate" min="0" step="0.01" value="0" />
+      </fieldset>
+
+      <div class="buttons">
+        <button type="submit" id="calculate-btn">Calculate</button>
+        <button type="button" id="reset-btn">Reset</button>
+      </div>
+    </form>
+
+    <section id="results" class="hidden">
+      <h2>Salary Breakdown</h2>
+      <ul>
+        <li>Gross Salary: <span id="gross-salary"></span></li>
+        <li>Total Deductions: <span id="total-deductions"></span></li>
+        <li>Tax Amount: <span id="tax-amount"></span></li>
+        <li>Net Salary (After Deductions): <span id="net-salary"></span></li>
+        <li>Overtime Earnings: <span id="overtime-earnings"></span></li>
+        <li><strong>Total Salary including Overtime: <span id="total-salary"></span></strong></li>
+      </ul>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

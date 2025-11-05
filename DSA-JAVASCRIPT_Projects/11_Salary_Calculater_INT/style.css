@@ -1,0 +1,124 @@
+body {
+    background-color: #f5f8fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+  }
+  
+  .container {
+    background: #ffffff;
+    padding: 24px 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px #d3d9e0;
+    max-width: 460px;
+    width: 100%;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 24px;
+  }
+  
+  form fieldset {
+    border: 1.5px solid #2980b9;
+    border-radius: 6px;
+    padding: 18px 22px;
+    margin-bottom: 20px;
+  }
+  
+  form legend {
+    padding: 0 8px;
+    font-weight: 600;
+    color: #2980b9;
+  }
+  
+  label {
+    display: block;
+    margin-top: 14px;
+    font-weight: 500;
+    color: #34495e;
+  }
+  
+  input[type="number"],
+  select {
+    width: 100%;
+    padding: 6px 8px;
+    margin-top: 6px;
+    border-radius: 5px;
+    border: 1.5px solid #bdc3c7;
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+  }
+  
+  input[type="number"]:focus,
+  select:focus {
+    border-color: #2980b9;
+    outline: none;
+  }
+  
+  .buttons {
+    text-align: center;
+    margin-top: 18px;
+  }
+  
+  button {
+    background-color: #2980b9;
+    color: #fff;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    cursor: pointer;
+    margin: 0 12px;
+    box-shadow: 0 3px 10px #96b8d4;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #1b4f72;
+  }
+  
+  button#reset-btn {
+    background-color: #c0392b;
+    box-shadow: 0 3px 10px #d98275;
+  }
+  
+  button#reset-btn:hover {
+    background-color: #8e2618;
+  }
+  
+  #results {
+    background-color: #dff0d8;
+    border: 1px solid #c3e6cb;
+    border-radius: 8px;
+    padding: 18px 24px;
+    margin-top: 30px;
+  }
+  
+  #results.hidden {
+    display: none;
+  }
+  
+  #results h2 {
+    text-align: center;
+    color: #3c763d;
+    margin-bottom: 12px;
+  }
+  
+  #results ul {
+    list-style: none;
+    padding: 0;
+    color: #2c3e50;
+    font-size: 1.1em;
+  }
+  
+  #results ul li {
+    margin: 8px 0;
+  }
+  
